@@ -1,0 +1,121 @@
+campaign_id,campaign_name,channel,total_planned_budget,total_budget_actual_spend,total_revised_budget,Budget_Utilization,Budget_Variance,Growth_Action,Budget_Status
+CMP0001,Paid Search 2023 001,paid_search,14867.16,13679.39,14917.24,92.0107808081705,1187.7700000000004,Scale candidate - controlled test,Within review range
+CMP0002,Paid Social 2023 002,paid_social,49422.28,47041.22,51079.490000000005,95.18221336611748,2381.0599999999977,Optimize efficiency,Within review range
+CMP0003,Display 2024 003,display,40769.770000000004,30895.96,42102.34,75.78154107810762,9873.810000000005,High priority - corrective review,Under-utilized
+CMP0004,Video 2024 004,video,29625.96,27494.98,31426.25,92.80705165334727,2130.9799999999996,High priority - corrective review,Within review range
+CMP0005,Affiliate 2024 005,affiliate,18614.72,17057.46,19533.67,91.63425504117171,1557.260000000002,Scale candidate - controlled test,Within review range
+CMP0006,Paid Search 2024 006,paid_search,50135.67,35513.840000000004,51670.51,70.83547502207512,14621.829999999994,Scale candidate - controlled test,Under-utilized
+CMP0007,Paid Social 2024 007,paid_social,37197.92,34977.43,36532.66,94.03060708770813,2220.489999999998,High priority - corrective review,Within review range
+CMP0008,Display 2023 008,display,76141.89,62684.63,75283.65000000001,82.32607569893523,13457.260000000002,High priority - corrective review,Within review range
+CMP0009,Video 2024 009,video,63858.28,54786.64,65972.11,85.79410532197235,9071.64,High priority - corrective review,Within review range
+CMP0010,Affiliate 2023 010,affiliate,73569.34,57375.18000000001,71411.88,77.98789550103346,16194.159999999989,Optimize efficiency,Under-utilized
+CMP0011,Paid Search 2024 011,paid_search,53840.090000000004,40961.29,53120.44,76.07953478532447,12878.800000000003,Optimize efficiency,Under-utilized
+CMP0012,Paid Social 2024 012,paid_social,35704.57,25887.38,36618.5,72.50438809373702,9817.189999999999,High priority - corrective review,Under-utilized
+CMP0013,Display 2023 013,display,25531.87,22247.21,27099.25,87.13505904581216,3284.66,High priority - corrective review,Within review range
+CMP0014,Video 2025 014,video,48616.15,43162.47,51409.14,88.78216395169095,5453.68,High priority - corrective review,Within review range
+CMP0015,Affiliate 2024 015,affiliate,60983.68,58887.07,61795.799999999996,96.56201462424046,2096.6100000000006,Optimize efficiency,Within review range
+CMP0016,Paid Search 2024 016,paid_search,18289.41,15462.39,18399.86,84.5428584082264,2827.0200000000004,Scale candidate - controlled test,Within review range
+CMP0017,Paid Social 2024 017,paid_social,21125.059999999998,17839.66,20918.13,84.44785482266087,3285.399999999998,Scale candidate - controlled test,Within review range
+CMP0018,Display 2023 018,display,9256.84,7405.030000000001,9434.19,79.99522515242784,1851.8099999999995,High priority - corrective review,Under-utilized
+CMP0019,Video 2023 019,video,27023.53,21498.809999999998,28799.17,79.55589073670242,5524.720000000001,High priority - corrective review,Under-utilized
+CMP0020,Affiliate 2025 020,affiliate,75829.28,60255.89,78601.14,79.46256380121241,15573.39,Optimize efficiency,Under-utilized
+CMP0021,Paid Search 2024 021,paid_search,76193.25,71337.5,78650.48,93.62706013984179,4855.75,Optimize efficiency,Within review range
+CMP0022,Paid Social 2024 022,paid_social,38866.07,28807.41,39599.78,74.11968845833911,10058.66,Optimize efficiency,Under-utilized
+CMP0023,Display 2023 023,display,21131.3,19629.010000000002,21727.35,92.89068822079098,1502.2899999999972,High priority - corrective review,Within review range
+CMP0024,Video 2024 024,video,77960.53,66524.17,81361.05,85.3305768957702,11436.36,High priority - corrective review,Within review range
+CMP0025,Affiliate 2024 025,affiliate,65761.8,58281.78,67760.89,88.6255850661022,7480.020000000004,High priority - corrective review,Within review range
+CMP0026,Paid Search 2025 026,paid_search,49802.17,41140.87,51841.28,82.60858914380638,8661.299999999996,Scale candidate - controlled test,Within review range
+CMP0027,Paid Social 2023 027,paid_social,11757.4,10152.69,12037.52,86.3514892748397,1604.7099999999991,High priority - corrective review,Within review range
+CMP0028,Display 2023 028,display,8612.99,6701.4800000000005,8903.82,77.80666179805155,1911.5099999999993,High priority - corrective review,Under-utilized
+CMP0029,Video 2024 029,video,41244.99,36046.43,41240.56,87.39589947773051,5198.559999999998,High priority - corrective review,Within review range
+CMP0030,Affiliate 2024 030,affiliate,56128.75,51492.57,56143.21,91.74009754359396,4636.18,High priority - corrective review,Within review range
+CMP0031,Paid Search 2024 031,paid_search,36274.33,28183.59,37247.32,77.69568728078507,8090.740000000002,Scale candidate - controlled test,Under-utilized
+CMP0032,Paid Social 2024 032,paid_social,61445.049999999996,43909.18,64968.42,71.4608906657249,17535.869999999995,High priority - corrective review,Under-utilized
+CMP0033,Display 2023 033,display,56822.399999999994,45239.74,55893.17,79.61603170580617,11582.659999999996,Optimize efficiency,Under-utilized
+CMP0034,Video 2024 034,video,39122.92,34180.020000000004,40551.42,87.36571810079617,4942.899999999994,High priority - corrective review,Within review range
+CMP0035,Affiliate 2025 035,affiliate,22324.72,15913.35,23276.46,71.28129714504817,6411.370000000001,Scale candidate - controlled test,Under-utilized
+CMP0036,Paid Search 2024 036,paid_search,53747.66,41412.64,55888.76,77.05012646131942,12335.020000000004,Optimize efficiency,Under-utilized
+CMP0037,Paid Social 2025 037,paid_social,47793.96,40531.479999999996,48579.0,84.80460710935021,7262.480000000003,Optimize efficiency,Within review range
+CMP0038,Display 2023 038,display,39747.04,36151.63,40069.72,90.95426980222929,3595.4100000000035,Optimize efficiency,Within review range
+CMP0039,Video 2025 039,video,30625.16,24066.86,30360.35,78.58525473826096,6558.299999999999,High priority - corrective review,Under-utilized
+CMP0040,Affiliate 2023 040,affiliate,15821.08,14920.900000000001,15352.95,94.31024936350744,900.1799999999985,Scale candidate - controlled test,Within review range
+CMP0041,Paid Search 2024 041,paid_search,74625.44,66691.09999999999,78958.74,89.36778128209359,7934.340000000011,High priority - corrective review,Within review range
+CMP0042,Paid Social 2023 042,paid_social,27889.72,21665.550000000003,28470.64,77.68292403078985,6224.169999999998,Scale candidate - controlled test,Under-utilized
+CMP0043,Display 2025 043,display,57653.83,42997.2,60103.96000000001,74.57821969503154,14656.630000000005,High priority - corrective review,Under-utilized
+CMP0044,Video 2025 044,video,14555.92,11538.17,14762.3,79.26788550637816,3017.75,High priority - corrective review,Under-utilized
+CMP0045,Affiliate 2024 045,affiliate,11542.55,10543.72,11415.96,91.34653954282199,998.8299999999999,Scale candidate - controlled test,Within review range
+CMP0046,Paid Search 2023 046,paid_search,14833.84,11529.48,15333.72,77.72417661239436,3304.3600000000006,Profitability review - high ROAS,Under-utilized
+CMP0047,Paid Social 2023 047,paid_social,55545.45,50118.56,57386.83,90.22982080440433,5426.889999999999,Optimize efficiency,Within review range
+CMP0048,Display 2024 048,display,66122.95999999999,57998.75,68084.52,87.71348106618338,8124.209999999992,Optimize efficiency,Within review range
+CMP0049,Video 2023 049,video,28288.510000000002,25032.55,27962.98,88.49016791623171,3255.9600000000028,High priority - corrective review,Within review range
+CMP0050,Affiliate 2023 050,affiliate,37882.58,35219.4,39734.41,92.96990859651059,2663.1800000000003,Scale candidate - controlled test,Within review range
+CMP0051,Paid Search 2024 051,paid_search,51270.89,36822.31,55065.11,71.81913557576239,14448.580000000002,Scale candidate - controlled test,Under-utilized
+CMP0052,Paid Social 2023 052,paid_social,53436.270000000004,48307.28,56188.56,90.4016691284777,5128.990000000005,Optimize efficiency,Within review range
+CMP0053,Display 2023 053,display,40111.22,35394.75,41005.6,88.24151945515494,4716.470000000001,High priority - corrective review,Within review range
+CMP0054,Video 2024 054,video,16931.72,14158.050000000001,17695.59,83.61849829786932,2773.67,High priority - corrective review,Within review range
+CMP0055,Affiliate 2024 055,affiliate,46092.8,41199.55,47048.84,89.38391679394613,4893.25,Scale candidate - controlled test,Within review range
+CMP0056,Paid Search 2025 056,paid_search,60120.49,52535.840000000004,61791.72,87.38425119289614,7584.649999999994,Scale candidate - controlled test,Within review range
+CMP0057,Paid Social 2024 057,paid_social,55880.39,52562.770000000004,58571.68,94.06299777077433,3317.6199999999953,Optimize efficiency,Within review range
+CMP0058,Display 2023 058,display,29871.43,25905.510000000002,29736.379999999997,86.72336744508047,3965.9199999999983,Optimize efficiency,Within review range
+CMP0059,Video 2025 059,video,22521.39,19164.260000000002,23168.75,85.0935932462428,3357.1299999999974,High priority - corrective review,Within review range
+CMP0060,Affiliate 2024 060,affiliate,79884.92,62309.32,83055.18,77.99885134766362,17575.6,Scale candidate - controlled test,Under-utilized
+CMP0061,Paid Search 2023 061,paid_search,50880.95,48907.03,51486.16,96.12051268696831,1973.9199999999983,Scale candidate - controlled test,Within review range
+CMP0062,Paid Social 2023 062,paid_social,64913.07,49907.15,65871.02,76.88305298147199,15005.919999999998,Scale candidate - controlled test,Under-utilized
+CMP0063,Display 2025 063,display,58760.38,57437.03999999999,60063.64,97.74790428516629,1323.3400000000038,High priority - corrective review,Within review range
+CMP0064,Video 2024 064,video,74222.9,55178.97,76114.05,74.34224477890248,19043.929999999993,High priority - corrective review,Under-utilized
+CMP0065,Affiliate 2024 065,affiliate,24191.51,18328.31,24352.05,75.76339798549161,5863.199999999997,Scale candidate - controlled test,Under-utilized
+CMP0066,Paid Search 2023 066,paid_search,26228.760000000002,19802.18,25927.3,75.49796482944674,6426.580000000002,Scale candidate - controlled test,Under-utilized
+CMP0067,Paid Social 2024 067,paid_social,76431.14,59042.06,78591.4,77.24869732415348,17389.08,High priority - corrective review,Under-utilized
+CMP0068,Display 2025 068,display,68674.8,57515.62,69012.07,83.75069166564737,11159.18,Optimize efficiency,Within review range
+CMP0069,Video 2024 069,video,31275.600000000002,23146.07,31893.79,74.00679763138037,8129.5300000000025,High priority - corrective review,Under-utilized
+CMP0070,Affiliate 2024 070,affiliate,18386.120000000003,17318.5,18443.45,94.19333714780495,1067.6200000000026,Scale candidate - controlled test,Within review range
+CMP0071,Paid Search 2023 071,paid_search,78158.38,62202.61,81329.68,79.58533685063584,15955.770000000004,Optimize efficiency,Under-utilized
+CMP0072,Paid Social 2024 072,paid_social,49808.42,37097.85,52328.8,74.48108171269034,12710.57,Optimize efficiency,Under-utilized
+CMP0073,Display 2023 073,display,79487.06,64824.15,81307.11,81.55308549592853,14662.909999999996,High priority - corrective review,Within review range
+CMP0074,Video 2023 074,video,30992.789999999997,26109.809999999998,31596.08,84.24478725535842,4882.98,High priority - corrective review,Within review range
+CMP0075,Affiliate 2023 075,affiliate,27312.34,23249.91,28776.15,85.12602728290582,4062.4300000000003,Scale candidate - controlled test,Within review range
+CMP0076,Paid Search 2024 076,paid_search,47970.37,40845.75,49319.22,85.14787357279087,7124.620000000003,Optimize efficiency,Within review range
+CMP0077,Paid Social 2025 077,paid_social,18894.65,14837.210000000001,18980.62,78.52598486873268,4057.4400000000005,Profitability review - high ROAS,Under-utilized
+CMP0078,Display 2023 078,display,31875.08,24620.800000000003,31539.72,77.2415316290971,7254.279999999999,High priority - corrective review,Under-utilized
+CMP0079,Video 2024 079,video,75572.78,62230.93,77212.18,82.34569378022087,13341.849999999999,High priority - corrective review,Within review range
+CMP0080,Affiliate 2024 080,affiliate,20903.18,17904.18,21958.84,85.65290065913416,2999.0,Scale candidate - controlled test,Within review range
+CMP0081,Paid Search 2023 081,paid_search,48241.240000000005,43017.04,49161.83,89.17067637564871,5224.200000000004,Scale candidate - controlled test,Within review range
+CMP0082,Paid Social 2023 082,paid_social,53455.130000000005,47464.49,55015.97,88.79314295933803,5990.640000000007,Optimize efficiency,Within review range
+CMP0083,Display 2025 083,display,61419.31,48391.76,63342.729999999996,78.78916256141595,13027.549999999996,High priority - corrective review,Under-utilized
+CMP0084,Video 2023 084,video,8102.32,6105.33,8255.57,75.35286189634573,1996.9899999999998,High priority - corrective review,Under-utilized
+CMP0085,Affiliate 2024 085,affiliate,63165.68,51639.87,61694.59,81.75305007402754,11525.809999999998,Optimize efficiency,Within review range
+CMP0086,Paid Search 2023 086,paid_search,13698.33,11691.91,14114.51,85.35281308013458,2006.42,Scale candidate - controlled test,Within review range
+CMP0087,Paid Social 2023 087,paid_social,20215.14,16943.37,21113.379999999997,83.81524936260644,3271.7700000000004,Scale candidate - controlled test,Within review range
+CMP0088,Display 2025 088,display,54373.06,41644.02,56483.049999999996,76.58943601849887,12729.04,Optimize efficiency,Under-utilized
+CMP0089,Video 2023 089,video,48147.869999999995,43045.82,48285.759999999995,89.40337339948788,5102.049999999996,Optimize efficiency,Within review range
+CMP0090,Affiliate 2024 090,affiliate,34681.0,28020.73,35359.17,80.79562296358236,6660.27,Scale candidate - controlled test,Within review range
+CMP0091,Paid Search 2024 091,paid_search,33046.33,32104.58,34418.43,97.15021304937643,941.75,Scale candidate - controlled test,Within review range
+CMP0092,Paid Social 2024 092,paid_social,64885.51,49872.479999999996,66845.59,76.8622763387388,15013.030000000006,Scale candidate - controlled test,Under-utilized
+CMP0093,Display 2024 093,display,78979.48,72153.85,83897.56,91.35771721971328,6825.62999999999,Optimize efficiency,Within review range
+CMP0094,Video 2023 094,video,66477.07,49539.43,67896.34,74.52107922325698,16937.640000000007,High priority - corrective review,Under-utilized
+CMP0095,Affiliate 2025 095,affiliate,23477.18,17881.69,22916.22,76.16626017264424,5595.490000000002,Scale candidate - controlled test,Under-utilized
+CMP0096,Paid Search 2025 096,paid_search,27118.28,23764.0,28633.280000000002,87.63092644518753,3354.279999999999,Scale candidate - controlled test,Within review range
+CMP0097,Paid Social 2023 097,paid_social,50950.03,40602.61,51393.78,79.69104238015169,10347.419999999998,Optimize efficiency,Under-utilized
+CMP0098,Display 2024 098,display,49776.78,43337.61,52213.3,87.06390811137241,6439.169999999998,Optimize efficiency,Within review range
+CMP0099,Video 2023 099,video,12962.09,9348.4,13261.51,72.12108541138042,3613.6900000000005,High priority - corrective review,Under-utilized
+CMP0100,Affiliate 2023 100,affiliate,61774.4,43167.8,66110.26,69.87975601543683,18606.6,High priority - corrective review,Under-utilized
+CMP0101,Paid Search 2023 101,paid_search,74445.68,52545.91,76643.7,70.58288674373048,21899.76999999999,High priority - corrective review,Under-utilized
+CMP0102,Paid Social 2025 102,paid_social,75494.94,67070.47,79221.41,88.84101371562122,8424.470000000001,High priority - corrective review,Within review range
+CMP0103,Display 2024 103,display,33787.21,28256.07,33374.04,83.62948583206486,5531.139999999999,Optimize efficiency,Within review range
+CMP0104,Video 2023 104,video,58750.28,53604.75,61499.53,91.24169280554918,5145.529999999999,High priority - corrective review,Within review range
+CMP0105,Affiliate 2023 105,affiliate,75627.48000000001,55272.82,79108.29999999999,73.0856297208369,20354.66000000001,Optimize efficiency,Under-utilized
+CMP0106,Paid Search 2024 106,paid_search,41333.420000000006,33985.21,43184.43,82.22210985686642,7348.210000000006,Scale candidate - controlled test,Within review range
+CMP0107,Paid Social 2024 107,paid_social,74343.86,66794.72,74390.58,89.84564428050952,7549.139999999999,Optimize efficiency,Within review range
+CMP0108,Display 2023 108,display,56160.770000000004,48553.9,59111.58,86.45518927179951,7606.870000000003,Optimize efficiency,Within review range
+CMP0109,Video 2024 109,video,69532.05,50775.13,70145.31,73.02406588041053,18756.920000000006,High priority - corrective review,Under-utilized
+CMP0110,Affiliate 2025 110,affiliate,37632.259999999995,30384.260000000002,39237.62,80.73992898646004,7247.999999999993,Scale candidate - controlled test,Within review range
+CMP0111,Paid Search 2023 111,paid_search,40817.340000000004,36543.87,41330.66,89.53025846368234,4273.470000000001,Scale candidate - controlled test,Within review range
+CMP0112,Paid Social 2024 112,paid_social,57155.15,48945.75,59883.92,85.63663991783767,8209.400000000001,Optimize efficiency,Within review range
+CMP0113,Display 2025 113,display,20114.75,19245.76,19683.98,95.67983693558209,868.9900000000016,High priority - corrective review,Within review range
+CMP0114,Video 2024 114,video,59545.21,54531.03,62475.73,91.57920511154465,5014.18,High priority - corrective review,Within review range
+CMP0115,Affiliate 2025 115,affiliate,53698.12,52989.89,55260.54,98.68108976627114,708.2300000000032,Optimize efficiency,Within review range
+CMP0116,Paid Search 2023 116,paid_search,43360.18,36411.2,43855.73,83.97382114188639,6948.980000000003,Scale candidate - controlled test,Within review range
+CMP0117,Paid Social 2023 117,paid_social,78212.52,64353.11,79155.41,82.27980635325393,13859.410000000003,Optimize efficiency,Within review range
+CMP0118,Display 2023 118,display,72976.15,56065.52,75749.44,76.827182579514,16910.629999999997,High priority - corrective review,Under-utilized
+CMP0119,Video 2025 119,video,18913.0,16825.46,20448.74,88.96240681013059,2087.540000000001,High priority - corrective review,Within review range
+CMP0120,Affiliate 2023 120,affiliate,20205.92,18220.92,20351.7,90.17614639669958,1985.0,Scale candidate - controlled test,Within review range

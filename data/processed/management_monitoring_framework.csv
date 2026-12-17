@@ -1,0 +1,8 @@
+KPI,Review_Frequency,Decision_Use,Control
+ROAS,Weekly,Advertising efficiency,Compare with channel and campaign baseline
+Estimated profit and margin,Weekly and monthly,Modelled economic outcome,Reconcile cost assumptions
+CPL,Weekly,Lead acquisition efficiency,Check lead quality alongside CPL
+Purchase conversion rate,Weekly,Downstream conversion quality,Use consistent conversion definitions
+Budget utilization,Weekly,Budget control,Investigate sustained variance
+Revenue per purchase,Monthly,Order value trend,Segment by product and customer mix
+Incremental lift,Per experiment,Causal impact measurement,Use randomized holdouts where feasible
